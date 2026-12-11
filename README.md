@@ -156,15 +156,7 @@ Hands-on cybersecurity learning and technical challenges.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MR-Titus02&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="170" src="https://streak-stats.demolab.com?user=MR-Titus02&theme=tokyonight&hide_border=true"/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MR-Titus02&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=MR-Titus02&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+<img src="https://streak-stats.demolab.com/?user=MR-Titus02&theme=tokyonight&hide_border=true&card_width=700" width="90%" />
 
 </div>
 
