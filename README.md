@@ -1,187 +1,199 @@
-<h1 align="center">Hey, I'm Titus Senthilkumaran 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Full Stack Software Engineer · Backend & Infrastructure · Cybersecurity · AI Automation
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0D9488&height=200&section=header&text=Titus%20Senthilkumaran&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%7C%20Infrastructure%20%7C%20Cybersecurity&descSize=13&descAlignY=58" width="100%"/>
 
-<p align="center">
-  <a href="https://mrtitus.netlify.app">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/titus-senthilkumaran/">LinkedIn</a> •
-  <a href="https://github.com/MR-Titus02">GitHub</a>
-</p>
+<a href="https://mrtitus.netlify.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-Visit-0D9488?style=for-the-badge"/>
+</a>
+<a href="https://www.linkedin.com/in/titus-senthilkumaran/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:titusroxsan@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<p align="center">
-  Building things that work, systems that scale, and exploring how to make them secure.
-</p>
+<br/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=14B8A6&center=true&vCenter=true&width=600&lines=Building+Full+Stack+Applications;Engineering+Backend+Systems;Exploring+Infrastructure+%26+DevOps;Learning+Cybersecurity;Experimenting+with+AI+%26+Automation" />
 
-## About Me
-
-I'm a Software Engineer interested in building reliable, scalable, and maintainable software — from frontend experiences to backend systems and deployment infrastructure.
-
-My work and interests span across:
-
-- **Full Stack Engineering:** Building end-to-end applications with modern JavaScript and TypeScript ecosystems.
-- **Backend Engineering:** Designing REST APIs, authentication systems, database architectures, and modular services.
-- **Infrastructure & DevOps:** Working with Linux servers, Docker, PostgreSQL, Redis, CI/CD, and self-hosted infrastructure.
-- **Cybersecurity:** Developing practical security knowledge through hands-on labs, web application testing, and CTF challenges.
-- **AI & Automation:** Exploring LLM integrations, AI-powered applications, and workflow automation.
-
-Currently pursuing Information Systems at Sabaragamuwa University of Sri Lanka while working on professional software engineering projects and independent experiments.
+</div>
 
 ---
 
-## Tech Stack
+<div align="center">
 
-### Frontend Development
+### ABOUT ME
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
-</p>
+**Software Engineer | Information Systems Undergraduate**
 
-### Backend Development
+Building applications, engineering backend systems, managing infrastructure and exploring cybersecurity.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,hono,php,postgres,mongodb,mysql,redis" />
-</p>
+<br/>
 
-### Infrastructure & DevOps
+<img src="https://img.shields.io/badge/Focus-Full%20Stack%20Engineering-0D9488?style=flat-square"/>
+<img src="https://img.shields.io/badge/Exploring-Cybersecurity-0D9488?style=flat-square"/>
+<img src="https://img.shields.io/badge/Building-AI%20%26%20Automation-0D9488?style=flat-square"/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,git,github,githubactions,aws" />
-</p>
-
-### AI, Automation & Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,firebase,supabase,postman,vscode" />
-</p>
-
-**Also working with:** Drizzle ORM, Prisma, n8n, Zod, JWT, REST APIs, WebSockets, OpenAI APIs, Gemini APIs, Docker Compose, and Caddy.
+</div>
 
 ---
 
-## Featured Projects
+## ⚡ TECH ARSENAL
 
-A selection of things I've built, explored, or actively worked on.
+<div align="center">
 
-### 01. InstaBox Infrastructure
+#### FRONTEND
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" />
 
-**Self-hosted infrastructure & deployment ecosystem**
+#### BACKEND & DATABASES
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,postgres,mongodb,mysql,redis&theme=dark" />
 
-Designing and managing a multi-server environment for application hosting, automation, databases, and monitoring.
+#### INFRASTRUCTURE & DEVOPS
+<img src="https://skillicons.dev/icons?i=linux,docker,nginx,aws,git,github,githubactions&theme=dark" />
 
-- Multi-server Debian infrastructure.
-- Docker-based application deployments.
-- PostgreSQL and Redis services.
-- n8n automation with queue-mode workers.
-- GitHub Container Registry integration.
-- Health checks, deployment auditing, and rollback workflows.
-- Centralized infrastructure monitoring.
+#### AI & DEVELOPMENT TOOLS
+<img src="https://skillicons.dev/icons?i=python,firebase,supabase,postman,vscode&theme=dark" />
 
-**Focus:** Infrastructure Engineering · DevOps · Linux · Docker · Automation
+<br/>
 
-### 02. DreamRoute
+<img src="https://img.shields.io/badge/Hono-Backend-black?style=flat-square"/>
+<img src="https://img.shields.io/badge/Drizzle-ORM-C5F74F?style=flat-square"/>
+<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenAI-LLM-412991?style=flat-square"/>
 
-**AI-powered Career Guidance Platform**
-
-An independent project exploring personalized career guidance through AI.
-
-- AI-powered career roadmap generation.
-- React-based interactive frontend.
-- Node.js and Express backend.
-- MySQL database.
-- Google and GitHub authentication.
-- JWT-based authentication and role-based access control.
-- Interactive roadmap visualization using React Flow.
-
-**Focus:** Full Stack Development · AI Integration · Authentication · System Design
-
-### 03. MediaFlow AI
-
-**AI-powered Content & Automation Platform**
-
-An ongoing exploration into AI-assisted media workflows and automated content operations.
-
-- AI-powered content generation.
-- Multi-provider LLM integration.
-- Workflow orchestration.
-- Automated content processing.
-- Modular backend architecture.
-
-**Focus:** AI Engineering · LLM Integration · Workflow Automation
-
-### 04. Cybersecurity Labs
-
-**Hands-on Security Research & Practice**
-
-Continuously developing practical cybersecurity skills through:
-
-- TryHackMe learning paths and practical rooms.
-- OverTheWire challenges.
-- Web application security testing.
-- Linux and networking fundamentals.
-- CTF challenges and technical writeups.
-
-**Focus:** Web Security · Linux · Networking · Penetration Testing
+</div>
 
 ---
 
-## Engineering Interests
+## 🚀 SELECTED PROJECTS
 
-Beyond writing application code, I'm particularly interested in:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Area | Interests |
-|---|---|
-| Backend Engineering | API design, authentication, scalability, clean architecture |
-| Infrastructure | Linux administration, self-hosting, containerization |
-| Databases | PostgreSQL, query optimization, schema design |
-| DevOps | CI/CD, automated deployments, monitoring |
-| Cybersecurity | Web application security, penetration testing |
-| Artificial Intelligence | LLMs, AI agents, workflow automation |
+### 🖥️ InstaBox
+**Infrastructure & DevOps**
+
+Multi-server self-hosted infrastructure ecosystem.
+
+- Docker deployments
+- PostgreSQL & Redis
+- n8n queue workers
+- CI/CD & rollback workflows
+
+`Linux` `Docker` `PostgreSQL` `Redis`
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 MediaFlow AI
+**AI & Automation**
+
+AI-powered content generation and workflow automation platform.
+
+- Multi-provider LLM integration
+- Automated workflows
+- Modular backend architecture
+
+`TypeScript` `AI APIs` `n8n`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 DreamRoute
+**AI Career Guidance**
+
+Personalized AI career roadmap generation platform.
+
+- Interactive roadmaps
+- Authentication & RBAC
+- AI integrations
+
+`React` `Express` `MySQL` `OpenAI`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Cybersecurity Labs
+**Security Research & Practice**
+
+Hands-on cybersecurity learning and technical challenges.
+
+- TryHackMe
+- OverTheWire
+- Web application security
+- CTF writeups
+
+`Linux` `Networking` `Web Security`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Currently Exploring
+## ⚙️ ENGINEERING INTERESTS
 
-- Building production-ready backend systems with TypeScript.
-- Improving infrastructure automation and deployment workflows.
-- Linux administration, networking, and practical penetration testing.
-- Designing AI-powered applications and multi-provider LLM workflows.
-- Exploring autonomous agents and self-hosted automation systems.
+<div align="center">
 
----
+| <img src="https://img.shields.io/badge/01-Backend-0D9488?style=for-the-badge"/> | <img src="https://img.shields.io/badge/02-Infrastructure-0D9488?style=for-the-badge"/> | <img src="https://img.shields.io/badge/03-Security-0D9488?style=for-the-badge"/> |
+|:---:|:---:|:---:|
+| API Design & Architecture | Linux & Self-hosting | Penetration Testing |
+| Database Engineering | Docker & CI/CD | Web Application Security |
 
-## GitHub Statistics
+| <img src="https://img.shields.io/badge/04-AI-0D9488?style=for-the-badge"/> | <img src="https://img.shields.io/badge/05-Automation-0D9488?style=for-the-badge"/> | <img src="https://img.shields.io/badge/06-Engineering-0D9488?style=for-the-badge"/> |
+|:---:|:---:|:---:|
+| LLM Integrations | Workflow Orchestration | System Design |
+| AI Agents | n8n & APIs | Scalable Applications |
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MR-Titus02&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://streak-stats.demolab.com?user=MR-Titus02&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MR-Titus02&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+</div>
 
 ---
 
-## Let's Connect
+## 📊 GITHUB STATISTICS
 
-I'm always interested in connecting with developers, engineers, and people building interesting things.
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/titus-senthilkumaran/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://mrtitus.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-222222?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="mailto:titusroxsan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MR-Titus02&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<p align="center">
-  <i>"Build with purpose. Understand what you build. Never stop exploring."</i>
-</p>
+<img height="170" src="https://streak-stats.demolab.com?user=MR-Titus02&theme=tokyonight&hide_border=true"/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MR-Titus02&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=MR-Titus02&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### CONNECT WITH ME
+
+<a href="https://www.linkedin.com/in/titus-senthilkumaran/">
+<img src="https://skillicons.dev/icons?i=linkedin" width="40"/>
+</a>
+&nbsp;
+<a href="https://github.com/MR-Titus02">
+<img src="https://skillicons.dev/icons?i=github" width="40"/>
+</a>
+&nbsp;
+<a href="https://mrtitus.netlify.app">
+<img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=MR-Titus02&style=flat-square&color=0D9488&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+<i>Build. Experiment. Understand. Improve.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0D9488&height=100&section=footer" width="100%"/>
+
+</div>
